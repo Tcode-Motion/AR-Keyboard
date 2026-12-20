@@ -24,8 +24,8 @@
 
 <div align="center">
 
-[![Star](https://img.shields.io/github/stars/Tcode-Motion/virtual-keyboard?style=for-the-badge&color=yellow)](https://github.com/Tcode-Motion/virtual-keyboard/stargazers)
-[![Forks](https://img.shields.io/github/forks/Tcode-Motion/virtual-keyboard?style=for-the-badge&color=blue)](https://github.com/Tcode-Motion/virtual-keyboard/forks)
+[![Star](https://img.shields.io/github/stars/Tcode-Motion/AR-Keyboard?style=for-the-badge&color=yellow)](https://github.com/Tcode-Motion/AR-Keyboard/stargazers)
+[![Forks](https://img.shields.io/github/forks/Tcode-Motion/AR-Keyboard?style=for-the-badge&color=blue)](https://github.com/Tcode-Motion/AR-Keyboard/forks)
 [![GitHub](https://img.shields.io/badge/GitHub-Tcode--Motion-181717?style=for-the-badge&logo=github)](https://github.com/Tcode-Motion)
 
 </div>
@@ -152,8 +152,8 @@ The HUD window is rendered **invisible to the Windows Focus Manager:**
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/Tcode-Motion/virtual-keyboard.git
-cd virtual-keyboard
+git clone https://github.com/Tcode-Motion/AR-Keyboard.git
+cd AR-Keyboard
 
 # 2. Install dependencies
 pip install opencv-python mediapipe pyautogui numpy
@@ -182,9 +182,10 @@ Step 5 → Exit: click Pwr button (top right) or press Q
 ## 📁 Project Structure
 
 ```
-virtual-keyboard/
-├── virtual_keyboard_v2_main.py   # Main entry point — run this
-└── README.md
+AR-Keyboard/
+|-- virtual_keyboard_v2_main.py   # Main entry point, run this
+|-- README.md
+`-- .github/workflows/            # Template workflow, not used yet
 ```
 
 ---
@@ -196,6 +197,7 @@ virtual-keyboard/
 | **OS** | Windows 10 / 11 (Ghost HUD ctypes required) |
 | **Python** | 3.10 or higher |
 | **Hardware** | Standard webcam |
+| **Display** | HUD renders at a fixed 1366x768 canvas (SCREEN_W, SCREEN_H in the script). On other resolutions the window keeps that size. |
 | **Dependencies** | opencv-python, mediapipe, pyautogui, numpy |
 
 ---
